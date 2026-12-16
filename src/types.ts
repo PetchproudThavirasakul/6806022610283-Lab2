@@ -20,3 +20,5 @@ export interface Equipment {
   status: Status;
   borrowedBy?: string;
 }
+
+
